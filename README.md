@@ -64,7 +64,7 @@ emoji.name #=> "music"
 emoji.raw  #=> "♫"
 emoji.image_filename #=> "unicode/266b.png"
 
-# Joplin
+# Alienwave
 emoji = Emoji.create("music") do |char|
   char.add_tag "notes"
 end
