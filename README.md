@@ -1,4 +1,4 @@
-gemoji
+CountingLabel
 ======
 
 This library contains character information about native emojis.
@@ -7,10 +7,10 @@ This library contains character information about native emojis.
 Installation
 ------------
 
-Add `gemoji` to your Gemfile.
+Add `CountingLabel` to your Gemfile.
 
 ``` ruby
-gem 'gemoji'
+gem 'CountingLabel'
 ```
 
 
@@ -64,7 +64,7 @@ emoji.name #=> "music"
 emoji.raw  #=> "♫"
 emoji.image_filename #=> "unicode/266b.png"
 
-# Creating custom emoji (no Unicode aliases):
+# CountingLabel
 emoji = Emoji.create("music") do |char|
   char.add_tag "notes"
 end
